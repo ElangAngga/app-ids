@@ -1,0 +1,55 @@
+<div class="container-fluid">
+  <a href="#" routerLink="/post/create/" class="btn btn-success">Create New Post</a>
+  <p></p>
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered mt-3">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tanggal</th>
+          <th>Waktu</th>
+          <th>Karbon Monoksida</th>
+          <th>Detektor Pertama</th>
+          <th>Hidrokarbon Nonmetana</th>
+          <th>Benzena</th>
+          <th>Detektor Kedua</th>
+          <th>Oksida Nitrogen</th>
+          <th>Detektor Ketiga</th>
+          <th>Nitrogen Dioksida</th>
+          <th>Detektor Keempat</th>
+          <th>Detektor Kelima</th>
+          <th>Suhu/Temperatur</th>
+          <th>Kelembaban Relatif</th>
+          <th>Penanganan Udara</th>
+          <th width="250px">Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let posts of idssPosts | paginate: { itemsPerPage: 10, currentPage: p }">
+          <td>{{ posts.id }}</td>
+          <td>{{ posts.tanggal }}</td>
+          <td>{{ posts.waktu }}</td>
+          <td>{{ posts.karbon_monoksida }}</td>
+          <td>{{ posts.first_detector }}</td>
+          <td>{{ posts.hidrokarbon_nonmetana }}</td>
+          <td>{{ posts.benzena }}</td>
+          <td>{{ posts.second_detector }}</td>
+          <td>{{ posts.oksida_nitrogen }}</td>
+          <td>{{ posts.third_detector }}</td>
+          <td>{{ posts.nitrogen_dioksida }}</td>
+          <td>{{ posts.fourth_detector }}</td>
+          <td>{{ posts.fifth_detector }}</td>
+          <td>{{ posts.temperatur }}</td>
+          <td>{{ posts.kelembaban_relatif }}</td>
+          <td>{{ posts.air_handling }}</td>
+          <td>
+            <a href="#" [routerLink]="['/post/' + posts.id + '/view']" class="btn btn-info">View</a>
+            <a href="#" [routerLink]="['/post/' + posts.id + '/edit']" class="btn btn-primary">Edit</a>
+            <button type="button" (click)="deletePost(posts.id)" class="btn btn-danger">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <pagination-controls (pageChange)="p = $event"></pagination-controls>
+</div>

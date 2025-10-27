@@ -1,0 +1,129 @@
+<div class="container">
+  <h1>Create Air Condition</h1>
+  <a href="#" routerLink="/post/" class="btn btn-primary">Back</a>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <div class="form-group">
+      <label for="tanggal">Tanggal:</label>
+      <input formControlName="tanggal" id="tanggal" type="text" class="form-control">
+      <div *ngIf="f['tanggal'].touched && f['tanggal'].invalid" class="alert alert-danger">
+          <div *ngIf="f['tanggal'].errors && f['tanggal'].errors['required']">Tanggal is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="waktu">Waktu:</label>
+      <input formControlName="waktu" id="waktu" type="text" class="form-control">
+      <div *ngIf="f['waktu'].touched && f['waktu'].invalid" class="alert alert-danger">
+          <div *ngIf="f['waktu'].errors && f['waktu'].errors['required']">Waktu is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="karbon_monoksida">Karbon Monoksida:</label>
+      <input formControlName="karbon_monoksida" id="karbon_monoksida" type="text" class="form-control">
+      <div *ngIf="f['karbon_monoksida'].touched && f['karbon_monoksida'].invalid" class="alert alert-danger">
+          <div *ngIf="f['karbon_monoksida'].errors && f['karbon_monoksida'].errors['required']">Karbon Monoksida is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="first_detector">Detektor Pertama:</label>
+      <input formControlName="first_detector" id="first_detector" type="text" class="form-control">
+      <div *ngIf="f['first_detector'].touched && f['first_detector'].invalid" class="alert alert-danger">
+          <div *ngIf="f['first_detector'].errors && f['first_detector'].errors['required']">Detektor Pertama is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="hidrokarbon_nonmetana">Hidrokarbon Nonmetana:</label>
+      <input formControlName="hidrokarbon_nonmetana" id="hidrokarbon_nonmetana" type="text" class="form-control">
+      <div *ngIf="f['hidrokarbon_nonmetana'].touched && f['hidrokarbon_nonmetana'].invalid" class="alert alert-danger">
+          <div *ngIf="f['hidrokarbon_nonmetana'].errors && f['hidrokarbon_nonmetana'].errors['required']">Hidrokarbon Nonmetana is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="benzena">Benzena:</label>
+      <input formControlName="benzena" id="benzena" type="text" class="form-control">
+      <div *ngIf="f['benzena'].touched && f['benzena'].invalid" class="alert alert-danger">
+          <div *ngIf="f['benzena'].errors && f['benzena'].errors['required']">Benzena is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="second_detector">Detektor Kedua:</label>
+      <input formControlName="second_detector" id="second_detector" type="text" class="form-control">
+      <div *ngIf="f['second_detector'].touched && f['second_detector'].invalid" class="alert alert-danger">
+          <div *ngIf="f['second_detector'].errors && f['second_detector'].errors['required']">Detektor Kedua is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="oksida_nitrogen">Oksida Nitrogen:</label>
+      <input formControlName="oksida_nitrogen" id="oksida_nitrogen" type="text" class="form-control">
+      <div *ngIf="f['oksida_nitrogen'].touched && f['oksida_nitrogen'].invalid" class="alert alert-danger">
+          <div *ngIf="f['oksida_nitrogen'].errors && f['oksida_nitrogen'].errors['required']">Oksida Nitrogen is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="third_detector">Detektor Ketiga:</label>
+      <input formControlName="third_detector" id="third_detector" type="text" class="form-control">
+      <div *ngIf="f['third_detector'].touched && f['third_detector'].invalid" class="alert alert-danger">
+          <div *ngIf="f['third_detector'].errors && f['third_detector'].errors['required']">Detektor Ketiga is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="nitrogen_dioksida">Nitrogen Dioksida:</label>
+      <input formControlName="nitrogen_dioksida" id="nitrogen_dioksida" type="text" class="form-control">
+      <div *ngIf="f['nitrogen_dioksida'].touched && f['nitrogen_dioksida'].invalid" class="alert alert-danger">
+          <div *ngIf="f['nitrogen_dioksida'].errors && f['nitrogen_dioksida'].errors['required']">Nitrogen Dioksida is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="fourth_detector">Detektor Keempat:</label>
+      <input formControlName="fourth_detector" id="fourth_detector" type="text" class="form-control">
+      <div *ngIf="f['fourth_detector'].touched && f['fourth_detector'].invalid" class="alert alert-danger">
+          <div *ngIf="f['fourth_detector'].errors && f['fourth_detector'].errors['required']">Detektor Keempat is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="fifth_detector">Detektor Kelima:</label>
+      <input formControlName="fifth_detector" id="fifth_detector" type="text" class="form-control">
+      <div *ngIf="f['fifth_detector'].touched && f['fifth_detector'].invalid" class="alert alert-danger">
+          <div *ngIf="f['fifth_detector'].errors && f['fifth_detector'].errors['required']">Detektor Kelima is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="temperatur">Temperatur:</label>
+      <input formControlName="temperatur" id="temperatur" type="text" class="form-control">
+      <div *ngIf="f['temperatur'].touched && f['temperatur'].invalid" class="alert alert-danger">
+          <div *ngIf="f['temperatur'].errors && f['temperatur'].errors['required']">Temperatur is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="kelembaban_relatif">Kelembaban Relatif:</label>
+      <input formControlName="kelembaban_relatif" id="kelembaban_relatif" type="text" class="form-control">
+      <div *ngIf="f['kelembaban_relatif'].touched && f['kelembaban_relatif'].invalid" class="alert alert-danger">
+          <div *ngIf="f['kelembaban_relatif'].errors && f['kelembaban_relatif'].errors['required']">Kelembaban Relatif is required.</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="air_handling">Penangan Udara:</label>
+      <input formControlName="air_handling" id="air_handling" type="text" class="form-control">
+      <div *ngIf="f['air_handling'].touched && f['air_handling'].invalid" class="alert alert-danger">
+          <div *ngIf="f['air_handling'].errors && f['air_handling'].errors['required']">Penanganan Udara is required.</div>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" type="submit" [disabled]="!form.valid">Submit</button>
+  </form>
+</div>
